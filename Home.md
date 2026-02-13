@@ -11,11 +11,12 @@
 
 | Section | Description |
 | :--- | :--- |
-| [📥 Installation](Installation) | How to download and run the binary. |
-| [🛠 Features](Features) | Deep dive into what Reducord can do. |
-| [🏗 Build from Source](Building) | Guide for developers to compile the project. |
-| [🗺 Roadmap](Roadmap) | What’s planned for future releases. |
-| [🤝 Contributing](Contributing) | How to help us make Reducord better. |
+| [📥 Installation](Installation) | How to download and run the binary |
+| [🛠 Features](Features) | Deep dive into what Reducord can do |
+| [🏗 Build from Source](Building) | Guide for developers to compile the project |
+| [🗺 Roadmap](Roadmap) | What’s planned for future releases |
+| [🤝 Contributing](Contributing) | How to help us make Reducord better |
+[❓ FAQ](FAQ) | Frequently Asked Questions |
 
 ---
 

@@ -27,14 +27,6 @@
 * **Safety First:** Intelligent locks prevent operations while Discord is active to ensure zero data corruption.
 * **Transparency:** Every action is logged in real-time. You know exactly what’s happening on your drive.
 
----
-
-## 📊 Current Project Status (v0.1.0)
-
-We are currently in the **MVP (Minimum Viable Product)** stage. 
-- **Stable:** Cache Cleanup, UI Engine, Safety Locks.
-- **In Progress:** Process Priority Optimization, Log Eraser.
-
 > [!TIP]
 > Found a bug? Or have a feature request? Please open an [Issue](https://github.com/shablin/reducord/issues) and tag it appropriately!
 
@@ -51,5 +43,5 @@ Reducord stands on the shoulders of these amazing technologies:
 
 ---
 <p align="center">
-  <i>"Keep it clean. Keep it fast. Reducord."</i>
+  <i>Keep it clean. Keep it fast. Reducord.</i>
 </p>
